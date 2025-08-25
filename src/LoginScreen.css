@@ -1,0 +1,60 @@
+.login-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-image: url('/public/wheatimage.jpg'); /* Set background image */
+  background-size: cover; /* Cover the entire container */
+  background-position: center; /* Center the background image */
+  background-repeat: no-repeat; /* Prevent the image from repeating */
+  padding: 20px; /* Add padding */
+  box-sizing: border-box; /* Include padding in the total height */
+}
+
+.login-screen h1 {
+  font-size: 32px; /* Increase font size */
+  margin-bottom: 20px; /* Add margin bottom */
+  color:#FFF;
+}
+
+.login-screen p {
+  font-size: 22px; /* Increase font size */
+  margin-bottom: 20px; /* Add margin bottom */
+   background-color: #FFF;
+  color: #0d0d0d;
+  font-weight: bold; /* Make text bold */
+  padding: 10px; /* Add padding to create space around the text */
+  position: relative; /* Position relative to place the border color overlay */
+}
+
+
+.buttons-container {
+  display: flex;
+  gap: 20px;
+}
+
+.login-btn,
+.signup-btn {
+  padding: 10px 20px; /* Adjust padding */
+  font-size: 18px; /* Increase font size */
+  border: none;
+  border-radius: 5px; /* Add border radius */
+  cursor: pointer;
+}
+
+.login-btn {
+  background-color: #4CAF50; /* Change background color */
+  color:#0d0d0d ; /* Change text color */
+}
+
+.signup-btn {
+  background-color: #4CAF50; /* Change background color */
+  color: #0d0d0d; /* Change text color */
+}
+
+.start-using-btn {
+  font-size: 24px; /* Increase font size */
+  margin-top: 28px; /* Add margin top */
+  color: #FFF; /* Change text color */
+}

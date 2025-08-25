@@ -1,0 +1,18 @@
+/* SplashScreen.css styles */
+.splash-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #fff; /* Change background color to red */
+}
+
+.splash-screen img {
+  width: 300px; /* Adjust image width as needed */
+}
+
+.splash-screen h1 {
+  font-size: 32px; /* Adjust font size as needed */
+  margin-top: 20px; /* Add margin top */
+}
